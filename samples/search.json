@@ -1,0 +1,38 @@
+{
+  "params": {
+    "ss": "Paris",
+    "checkin": "2026-06-01",
+    "checkout": "2026-06-04",
+    "group_adults": "2",
+    "dest_id": "-1456928",
+    "dest_type": "city"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "title": "Booking.com: Hotels in Paris. Book your hotel now!",
+      "canonical_url": "https://www.booking.com/searchresults.html",
+      "og": {
+        "site_name": "Booking.com",
+        "type": "website",
+        "url": "https://www.booking.com/searchresults.html",
+        "title": "Help! Which property is best?",
+        "description": "I found these great hotels on Booking.com and love them all. Help me decide which one to book!",
+        "locale": "en_US"
+      },
+      "total_results": 0,
+      "parsed": true
+    },
+    "meta": {
+      "url": "https://www.booking.com/searchresults.html?ss=Paris&checkin=2026-06-01&checkout=2026-06-04&group_adults=2&dest_id=-1456928&dest_type=city",
+      "duration_ms": 4979.6,
+      "scraped_at": "2026-11-12T13:14:46+00:00",
+      "cached": false,
+      "booking_pool_attempts": 2,
+      "booking_pool_stages": [
+        "aws_waf_replay_attempts_exhausted",
+        "aws_waf_replay_success"
+      ]
+    }
+  }
+}

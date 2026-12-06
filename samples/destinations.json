@@ -1,0 +1,56 @@
+{
+  "params": {
+    "q": "Paris",
+    "lang": "en-us",
+    "currency": "EUR"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "query": "Paris",
+      "suggestions": [
+        {
+          "name": "Paris",
+          "label": "Paris, Ile de France, France",
+          "dest_id": -1456928,
+          "dest_type": "city",
+          "country_code": "fr",
+          "latitude": 48.8566818237305,
+          "longitude": 2.35147643089294,
+          "image": "https://cf.bstatic.com/xdata/images/city/square150/977239.jpg?k=c2409c69613bc168e54e0c4930e1436a0f378d7fe40d9c94f4a03595e0f423a8&o="
+        },
+        {
+          "name": "Paris City Center",
+          "label": "Paris City Center, Paris, Ile de France, France",
+          "dest_id": 2281,
+          "dest_type": "district",
+          "country_code": "fr",
+          "latitude": 48.8580703735352,
+          "longitude": 2.33013200759888,
+          "image": "https://cf.bstatic.com/xdata/images/district/square150/56855.jpg?k=3fde2490119c56a4ea9c4e3b6c64eb0bc0c47936f2378a82bb1cdbc3a88b9326&o="
+        },
+        {
+          "name": "Paris - Charles de Gaulle Airport",
+          "label": "Paris - Charles de Gaulle Airport, Paris, Ile de France, France",
+          "dest_id": 8,
+          "dest_type": "airport",
+          "country_code": "fr",
+          "latitude": 49.0070991516113,
+          "longitude": 2.56843996047974,
+          "image": "https://cf.bstatic.com/static/img/plane-100.jpg"
+        }
+      ],
+      "parsed": true
+    },
+    "meta": {
+      "url": "https://www.booking.com/searchresults.html?ss=Paris&lang=en-us&selected_currency=EUR",
+      "duration_ms": 792.45,
+      "scraped_at": "2026-11-12T13:07:37+00:00",
+      "cached": false,
+      "booking_source": "graphql",
+      "booking_pool_stages": [
+        "aws_waf_replay_success"
+      ]
+    }
+  }
+}

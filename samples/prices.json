@@ -1,0 +1,55 @@
+{
+  "params": {
+    "ss": "Paris",
+    "checkin": "2026-11-20",
+    "checkout": "2026-11-23",
+    "group_adults": "2",
+    "dest_id": "-1456928",
+    "dest_type": "city"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "title": "Booking.com: hotels in Paris",
+      "canonical_url": "https://www.booking.com/searchresults.html?ss=Paris&checkin=2026-11-20&checkout=2026-11-23&group_adults=2&dest_id=-1456928&dest_type=city",
+      "prices": [
+        {
+          "name": "Royal Saint Michel",
+          "url": "https://www.booking.com/hotel/fr/royal-saint-michel.html",
+          "price": "$351.05",
+          "review_score": "8.8",
+          "location": "3 Boulevard Saint Michel, Paris",
+          "image": "https://cf.bstatic.com/xdata/images/hotel/square240/560523800.jpg?k=bed38a91ba6f93b43d4c930f406a71cf537f72f449714c8ddc332f6b5a6a3491&o="
+        },
+        {
+          "name": "Ibis Styles Paris Batignolles",
+          "url": "https://www.booking.com/hotel/fr/mirific.html",
+          "price": "$146.46",
+          "review_score": "8.3",
+          "location": "119 Avenue De Clichy, Paris",
+          "image": "https://cf.bstatic.com/xdata/images/hotel/square240/753148428.jpg?k=f66edc329a17da900502ecfe7770775c7840ab8a9faf90c1635227c3f5fe4bbf&o="
+        },
+        {
+          "name": "Mercure Tour Eiffel Grenelle",
+          "url": "https://www.booking.com/hotel/fr/toureiffelparis.html",
+          "price": "$162.47",
+          "review_score": "8.1",
+          "location": "64, Boulevard de Grenelle, Paris",
+          "image": "https://cf.bstatic.com/xdata/images/hotel/square240/776603526.jpg?k=7c793537248c9e1b946e5bb5e0902a6a80568961d7dc903aa0fa30eacbc3f231&o="
+        }
+      ],
+      "total_prices": 25,
+      "parsed": true
+    },
+    "meta": {
+      "url": "https://www.booking.com/searchresults.html?ss=Paris&checkin=2026-11-20&checkout=2026-11-23&group_adults=2&dest_id=-1456928&dest_type=city",
+      "duration_ms": 1423.85,
+      "scraped_at": "2026-10-23T19:48:12+00:00",
+      "cached": false,
+      "booking_source": "graphql",
+      "booking_pool_stages": [
+        "aws_waf_replay_success"
+      ]
+    }
+  }
+}

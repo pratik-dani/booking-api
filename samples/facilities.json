@@ -1,0 +1,29 @@
+{
+  "params": {
+    "country": "fr",
+    "slug": "muguet"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "title": "Hotel Muguet, Paris (updated prices 2027)",
+      "canonical_url": "https://www.booking.com/hotel/fr/muguet.html",
+      "facilities": [
+        "Free Wifi",
+        "Family rooms",
+        "Non-smoking rooms"
+      ],
+      "parsed": true
+    },
+    "meta": {
+      "url": "https://www.booking.com/hotel/fr/muguet.html",
+      "duration_ms": 1843.59,
+      "scraped_at": "2026-11-12T13:07:39+00:00",
+      "cached": false,
+      "booking_pool_attempts": 1,
+      "booking_pool_stages": [
+        "aws_waf_replay_success"
+      ]
+    }
+  }
+}

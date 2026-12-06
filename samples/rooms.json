@@ -1,0 +1,37 @@
+{
+  "params": {
+    "country": "fr",
+    "slug": "royal-saint-michel",
+    "checkin": "2026-11-20",
+    "checkout": "2026-11-23",
+    "group_adults": "2"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "title": "Royal Saint Michel, Paris (updated prices 2027)",
+      "canonical_url": "https://www.booking.com/hotel/fr/royal-saint-michel.html",
+      "rooms": [
+        {
+          "name": "Attic Single Room",
+          "price": "€ 978 € 588 Original price € 978 Current price € 588 € 326.12 × 3 nights € 978.35 Limited-time Deal - € 390.73 You're getting a discount because—for a limited time only—this property is offering reduced rates on rooms that match your search…",
+          "occupancy": "1 adult",
+          "beds": "1 twin bed",
+          "available": true
+        }
+      ],
+      "total_rooms": 1,
+      "parsed": true
+    },
+    "meta": {
+      "url": "https://www.booking.com/hotel/fr/royal-saint-michel.html?checkin=2026-11-20&checkout=2026-11-23&group_adults=2",
+      "duration_ms": 2017.76,
+      "scraped_at": "2026-10-23T20:48:29+00:00",
+      "cached": false,
+      "booking_pool_attempts": 1,
+      "booking_pool_stages": [
+        "aws_waf_replay_success"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "params": {
+    "country": "fr",
+    "slug": "muguet"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "title": "Hotel Muguet, Paris (updated prices 2027)",
+      "canonical_url": "https://www.booking.com/hotel/fr/muguet.html",
+      "photos": [
+        {
+          "url": "https://cf.bstatic.com/xdata/images/hotel/max500/923457252.jpg?k=b9514ab80877b77b3f18539a060f984008d4ad03b50a50471ccaec3359909d5f&o=&hp=1"
+        },
+        {
+          "url": "https://q-xx.bstatic.com/xdata/images/hotel/1200x630/923457252.jpg?k=b9514ab80877b77b3f18539a060f984008d4ad03b50a50471ccaec3359909d5f&o="
+        }
+      ],
+      "parsed": true
+    },
+    "meta": {
+      "url": "https://www.booking.com/hotel/fr/muguet.html",
+      "duration_ms": 1705.38,
+      "scraped_at": "2026-11-12T13:07:39+00:00",
+      "cached": false,
+      "booking_pool_attempts": 1,
+      "booking_pool_stages": [
+        "aws_waf_replay_success"
+      ]
+    }
+  }
+}

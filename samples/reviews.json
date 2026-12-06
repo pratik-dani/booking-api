@@ -1,0 +1,72 @@
+{
+  "params": {
+    "country": "fr",
+    "slug": "muguet",
+    "page": "1",
+    "limit": "10",
+    "sort": "recent_desc",
+    "lang": "en-us"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "title": "Hotel Muguet, Paris (updated prices 2027)",
+      "canonical_url": "https://www.booking.com/hotel/fr/muguet.html",
+      "reviews": [
+        {
+          "review_id": "3df1ec3a1b24b657",
+          "rating": "10",
+          "text": "Wonderful location, helpful and kind staff. Good size rooms.",
+          "positive_text": "Wonderful location, helpful and kind staff. Good size rooms.",
+          "author": "Claire",
+          "traveler_type": "Couple",
+          "stay_date": "November 2026",
+          "created_at": "2026-11-12",
+          "language": "xu"
+        },
+        {
+          "review_id": "0581299b5c89bba4",
+          "rating": "8",
+          "text": "És molt  centric i molt net!! El personal molt agradable. L’habitació una mica petita i l’esmorzar just",
+          "positive_text": "És molt  centric i molt net!! El personal molt agradable.",
+          "negative_text": "L’habitació una mica petita i l’esmorzar just",
+          "author": "Lídia",
+          "traveler_type": "Couple",
+          "stay_date": "November 2026",
+          "created_at": "2026-11-10",
+          "language": "ca"
+        },
+        {
+          "review_id": "2860ce69307e5ffb",
+          "rating": "10",
+          "author": "Darya",
+          "traveler_type": "Family",
+          "stay_date": "October 2026",
+          "created_at": "2026-11-10",
+          "language": "ru"
+        }
+      ],
+      "pagination": {
+        "page": 1,
+        "limit": 10,
+        "offset": 0,
+        "returned": 10,
+        "total_reviews": 1507,
+        "has_next_page": true
+      },
+      "parsed": true
+    },
+    "meta": {
+      "url": "https://www.booking.com/hotel/fr/muguet.html?lang=en-us",
+      "duration_ms": 2389.44,
+      "scraped_at": "2026-11-12T13:07:41+00:00",
+      "cached": false,
+      "booking_source": "graphql",
+      "booking_pool_attempts": 2,
+      "booking_pool_stages": [
+        "aws_waf_replay_success",
+        "aws_waf_replay_success"
+      ]
+    }
+  }
+}

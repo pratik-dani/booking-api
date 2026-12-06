@@ -1,0 +1,69 @@
+{
+  "params": {
+    "country": "fr",
+    "slug": "ritz-paris"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "title": "Booking.com: Hotels in Paris. Book your hotel now!",
+      "canonical_url": "https://www.booking.com/searchresults.html",
+      "og": {
+        "site_name": "Booking.com",
+        "type": "website",
+        "url": "https://www.booking.com/searchresults.html",
+        "title": "Help! Which property is best?",
+        "description": "I found these great hotels on Booking.com and love them all. Help me decide which one to book!",
+        "locale": "en_US"
+      },
+      "twitter": {
+        "app:id:iphone": "367003839",
+        "app:name:ipad": "Booking.com Hotel Reservations Worldwide & Hotel Deals",
+        "app:id:ipad": "367003839",
+        "app:name:googleplay": "Booking.com Hotel Reservations",
+        "app:id:googleplay": "com.booking",
+        "card": "summary_large_image",
+        "site": "@bookingcom",
+        "creator": "@bookingcom",
+        "title": "Help! Which property is best?",
+        "description": "I found these great hotels on Booking.com and love them all. Help me decide which one to book!"
+      },
+      "h1": "Paris: 11,907 properties found",
+      "page_type": "search_results",
+      "redirected": true,
+      "redirect": {
+        "requested_url": "https://www.booking.com/hotel/fr/ritz-paris.html",
+        "resolved_url": "https://www.booking.com/searchresults.html",
+        "message": "Booking.com served a city/search-results page instead of the requested hotel page."
+      },
+      "results": [
+        {
+          "name": "Hotel Clément",
+          "url": "https://www.booking.com/hotel/fr/clement-paris.html?label=gen173bo-10CAsoTUIKcml0ei1wYXJpc0gzWANopwKIAQGYATO4ARnIAQzYAQPoAQH4AQGIAgGYAgKoAgG4Apr01tcGwAIB0gIkNzFiZWUzMDAtZDZjZC00YjViLWI0NTctYzMxMGZkOWFiOWM32AIB4AIB&sid=e36c0b56af0e9d6a63a4bb…",
+          "image": "https://cf.bstatic.com/xdata/images/hotel/square240/550646466.jpg?k=e3a3942d2936ff89eb01f9fccf1ebb0147b9becbcc670aff9360eab3562b2e62&o=",
+          "review_score": "Scored 8.7 8.7Excellent 2,110 reviews"
+        },
+        {
+          "name": "Hotel Muguet",
+          "url": "https://www.booking.com/hotel/fr/muguet.html?label=gen173bo-10CAsoTUIKcml0ei1wYXJpc0gzWANopwKIAQGYATO4ARnIAQzYAQPoAQH4AQGIAgGYAgKoAgG4Apr01tcGwAIB0gIkNzFiZWUzMDAtZDZjZC00YjViLWI0NTctYzMxMGZkOWFiOWM32AIB4AIB&sid=e36c0b56af0e9d6a63a4bbe3d2bcc…",
+          "image": "https://cf.bstatic.com/xdata/images/hotel/square240/923457252.jpg?k=b9514ab80877b77b3f18539a060f984008d4ad03b50a50471ccaec3359909d5f&o=",
+          "review_score": "Scored 9.0 9.0Wonderful 1,507 reviews"
+        },
+        {
+          "name": "Hotel Frochot Montmartre",
+          "url": "https://www.booking.com/hotel/fr/opera-frochot.html?label=gen173bo-10CAsoTUIKcml0ei1wYXJpc0gzWANopwKIAQGYATO4ARnIAQzYAQPoAQH4AQGIAgGYAgKoAgG4Apr01tcGwAIB0gIkNzFiZWUzMDAtZDZjZC00YjViLWI0NTctYzMxMGZkOWFiOWM32AIB4AIB&sid=e36c0b56af0e9d6a63a4bb…",
+          "image": "https://cf.bstatic.com/xdata/images/hotel/square240/886499650.jpg?k=76296f6abb13a8b09efe806bd4b859e52b86684df92422a9c071e53da19fe8d5&o=",
+          "review_score": "Scored 8.1 8.1Very Good 69 reviews"
+        }
+      ],
+      "total_results": 20,
+      "parsed": true
+    },
+    "meta": {
+      "url": "https://www.booking.com/hotel/fr/ritz-paris.html",
+      "duration_ms": 2617.59,
+      "scraped_at": "2026-11-12T13:07:40+00:00",
+      "cached": false
+    }
+  }
+}

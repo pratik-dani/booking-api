@@ -1,0 +1,53 @@
+{
+  "params": {
+    "url": "https://www.booking.com/searchresults.html?ss=Paris"
+  },
+  "response": {
+    "success": true,
+    "data": {
+      "title": "Booking.com: Search results: Paris. Book your hotel now!",
+      "canonical_url": "https://www.booking.com/searchresults.html",
+      "og": {
+        "site_name": "Booking.com",
+        "type": "website",
+        "url": "https://www.booking.com/searchresults.html",
+        "title": "Help! Which property is best?",
+        "description": "I found these great hotels on Booking.com and love them all. Help me decide which one to book!",
+        "locale": "en_US"
+      },
+      "h1": "Paris: 11,905 properties found",
+      "results": [
+        {
+          "name": "Hotel Clément",
+          "url": "https://www.booking.com/hotel/fr/clement-paris.html?aid=304142&label=mkt123sc-50f9d647-768e-4337-bc2e-7331d23036b8&ucfs=1&arphpl=1&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=popularity&srp…",
+          "image": "https://cf.bstatic.com/xdata/images/hotel/square240/550646466.jpg?k=e3a3942d2936ff89eb01f9fccf1ebb0147b9becbcc670aff9360eab3562b2e62&o=",
+          "review_score": "Scored 8.7 8.7Excellent 2,110 reviews"
+        },
+        {
+          "name": "Hotel Trianon Rive Gauche",
+          "url": "https://www.booking.com/hotel/fr/trianon-rive-gauche.html?aid=304142&label=mkt123sc-50f9d647-768e-4337-bc2e-7331d23036b8&ucfs=1&arphpl=1&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=populari…",
+          "image": "https://cf.bstatic.com/xdata/images/hotel/square240/331794063.jpg?k=8563e44bbbd040247b1358f77dccfd21ac979dafa70760a109044d1f883a6235&o=",
+          "review_score": "Scored 8.4 8.4Very Good 3,488 reviews"
+        },
+        {
+          "name": "Hôtel Mathis Elysées",
+          "url": "https://www.booking.com/hotel/fr/mathis.html?aid=304142&label=mkt123sc-50f9d647-768e-4337-bc2e-7331d23036b8&ucfs=1&arphpl=1&group_adults=2&req_adults=2&no_rooms=1&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=popularity&srpvid=21a…",
+          "image": "https://cf.bstatic.com/xdata/images/hotel/square240/117096705.jpg?k=c8ba9707816cb354aa4ec94e2128534f186a9009d015d167090487a8da417de9&o=",
+          "review_score": "Scored 8.8 8.8Excellent 1,223 reviews"
+        }
+      ],
+      "total_results": 25,
+      "parsed": true
+    },
+    "meta": {
+      "url": "https://www.booking.com/searchresults.html?ss=Paris",
+      "duration_ms": 3333.24,
+      "scraped_at": "2026-11-12T13:07:42+00:00",
+      "cached": false,
+      "booking_pool_attempts": 1,
+      "booking_pool_stages": [
+        "aws_waf_replay_success"
+      ]
+    }
+  }
+}
